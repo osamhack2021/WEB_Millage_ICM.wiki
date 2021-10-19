@@ -160,7 +160,7 @@
 
 ## 기술 스택 (Technique Used) 
 ### 인프라 (Infra)
-| <img src="https://git.io/J6nhl" height=100> | <img src="https://git.io/J6nuS" height=100> | <img src="" height=100> |
+| <img src="https://git.io/J6nhl" height=100> | <img src="https://git.io/J6nuS" height=100> | <img src="https://git.io/J6nhj" height=100> |
 |:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
 |        [Ubuntu](https://ubuntu.com/)        |       [Ngnix](https://www.nginx.com/)       |                     SSL                     |
 
