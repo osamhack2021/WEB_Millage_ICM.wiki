@@ -38,188 +38,309 @@
 ## 기능 설명
  ※ 이미지를 클릭하면 확대된 원본 이미지를 확인할 수 있습니다.  
 <table>
-  <tbody>
-    <tr>
-      <td colspan=3 align="center">
-        <br>
-        <b> <h1>부대단위 게시판</h1></b><br>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">웹 화면</td>
-      <td align="center" width="20%">모바일 화면</td>
-      <td width="30%">기능</td>
-    </tr>
-    <tr>
-      <td>
-        <div align="center">
+    <tbody>
+      <tr>
+        <td colspan="2" align="center">
+          <br>
+          <b> <h1>부대단위 게시판</h1></b><br>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td>
+          <div align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/board%20web.png">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/board%20web.png">
+            </a>
+          </div>
+        </td>
+        <td>
+          <div>
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/board%20mobile.JPG">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/board%20mobile.JPG">
+            </a>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/post%20web.png">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/post%20web.png">
+            </a>
+        </td>
+        <td>
           <a
-            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/board%20web.png">
-            <img width="100%" height="100%"
-              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/board%20web.png">
-          </a>
-        </div>
-      </td>
-      <td>
-        <div>
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/post%20mobile.JPG">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/post%20mobile.JPG">
+            </a>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/poll%20web.png">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/poll%20web.png">
+            </a>
+        </td>
+        <td>
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/poll%20mobile.JPG">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/poll%20mobile.JPG">
+            </a>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/recruit%20web.png">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/recruit%20web.png">
+            </a>
+        </td>
+        <td>
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/recruit%20mobile.JPG">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/recruit%20mobile.JPG">
+            </a>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+      </tr>
+      <tr>
+        <td colspan="2" align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/star%20board%20web.png">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/star%20board%20web.png">
+            </a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <table>
+    <tbody>
+      <tr>
+        <td colspan=3 align="center">
+          <br>
+          <b> <h1>메시지</h1></b><br>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td>
+          <div align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20web.png">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20web.png">
+            </a>
+          </div>
+        </td>
+        <td>
+          <div float="left">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20mobile%201.PNG">
+              <img width="48%" height="50%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20mobile%201.PNG">
+            </a>
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20mobile%202.PNG">
+              <img width="48%" height="50%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20mobile%202.PNG">
+            </a>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20search%20web.PNG">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20search%20web.PNG">
+            </a>
+        </td>
+        <td>
           <a
-            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/board%20mobile.JPG">
-            <img width="100%" height="100%"
-              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/board%20mobile.JPG">
-          </a>
-        </div>
-      </td>
-      <td>
-        <div>
-        - 부대별로 독립적인 게시판 제공<br>
-        - 처음 부대 생성시 자동으로 기본 게시판 제공<br>
-        - 부대 관리자가 자유롭게 게시판 추가 / 수정 / 삭제 가능<br>
-        - 관리자만 글을 쓸 수 있는 관리자 게시판 생성 가능<br>
-      </div>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-          <a
-            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/post%20web.png">
-            <img width="100%" height="100%"
-              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/post%20web.png">
-          </a>
-      </td>
-      <td>
-        <a
-            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/post%20mobile.JPG">
-            <img width="100%" height="100%"
-              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/post%20mobile.JPG">
-          </a>
-      </td>
-      <td>
-        - 게시글 좋아요 버튼, 작성자에게 쪽지, 댓글 기능 탑재<br>
-        - 댓글 작성시 답글 (대댓글) 작성 가능<br>
-        - 댓글 좋아요 기능, 댓글 작성자에게 쪽지 보내기 기능, 댓글 삭제기능 탑재<br>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-          <a
-            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/poll%20web.png">
-            <img width="100%" height="100%"
-              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/poll%20web.png">
-          </a>
-      </td>
-      <td>
-          <a
-            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/poll%20mobile.JPG">
-            <img width="100%" height="100%"
-              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/poll%20mobile.JPG">
-          </a>
-      </td>
-      <td>
-        - 관리자가 설문 허용 시 설문 게시글 작성 가능<br>
-        - 설문 내용 추가, 최종 결과 확인 가능<br>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-          <a
-            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/recruit%20web.png">
-            <img width="100%" height="100%"
-              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/recruit%20web.png">
-          </a>
-      </td>
-      <td>
-          <a
-            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/recruit%20mobile.JPG">
-            <img width="100%" height="100%"
-              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/recruit%20mobile.JPG">
-          </a>
-      </td>
-      <td>
-        - 관리자가 모집 허용 시 모집 게시글 작성 가능<br>
-        - 모집 인원 설정 후 참여 인원 확인 가능<br>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-          <a
-            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/star%20board%20web.png">
-            <img width="100%" height="100%"
-              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/star%20board%20web.png">
-          </a>
-      </td>
-      <td>
-        - (웹) 자주 사용하는 게시판 즐겨찾기 설정 가능
-      </td>
-    </tr>
-  </tbody>
-</table>
-<table>
-  <tbody>
-    <tr>
-      <td colspan=3 align="center">
-        <br>
-        <b> <h1>메시지</h1></b><br>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">웹 화면</td>
-      <td align="center" width="20%">모바일 화면</td>
-      <td width="30%">기능</td>
-    </tr>
-    <tr>
-      <td>
-        <div align="center">
-          <a
-            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20web.png">
-            <img width="100%" height="100%"
-              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20web.png">
-          </a>
-        </div>
-      </td>
-      <td>
-        <div float="left">
-          <a
-            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20mobile%201.PNG">
-            <img width="48%" height="50%"
-              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20mobile%201.PNG">
-          </a>
-          <a
-            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20mobile%202.PNG">
-            <img width="48%" height="50%"
-              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20mobile%202.PNG">
-          </a>
-        </div>
-      </td>
-      <td>
-        <div>
-        - 부대 사용자간 <b>실시간 메시지</b> 기능 제공<br>
-        - 일반 사용자 및 관리자와 소통 가능
-      </div>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-          <a
-            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20search%20web.PNG">
-            <img width="100%" height="100%"
-              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20search%20web.PNG">
-          </a>
-      </td>
-      <td>
-        <a
-            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20search%20mobile.PNG">
-            <img width="100%" height="100%"
-              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20search%20mobile.PNG">
-          </a>
-      </td>
-      <td>
-        - 부대 내 사용자 검색 가능<br>
-        - 게시글 혹은 사용자 검색을 통해 부대 누구와든 연락 가능
-      </td>
-    </tr>
-  </tbody>
-</table>
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20search%20mobile.PNG">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20search%20mobile.PNG">
+            </a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
 
+  <table>
+    <tbody>
+      <tr>
+        <td colspan=3 align="center">
+          <br>
+          <b> <h1>유저 기능</h1></b><br>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td>
+          <div align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/login%20web.png">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/login%20web.png">
+            </a>
+          </div>
+        </td>
+        <td>
+          <div float="left">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/login%20mobile.PNG">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/login%20mobile.PNG">
+            </a>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td>
+          <div align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/register%20web.png">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/register%20web.png">
+            </a>
+          </div>
+        </td>
+        <td>
+          <div float="left">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/register%20mobile.PNG">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/register%20mobile.PNG">
+            </a>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/user%20role%20web.png">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/user%20role%20web.png">
+            </a>
+        </td>
+        <td>
+          <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/user%20role%20mobile.PNG">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/user%20role%20mobile.PNG">
+            </a>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/select%20unit%20web.png">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/select%20unit%20web.png">
+            </a>
+        </td>
+        <td>
+          <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/select%20unit%20mobile.PNG">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/select%20unit%20mobile.PNG">
+            </a>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20user%20web.png">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20user%20web.png">
+            </a>
+        </td>
+        <td>
+          <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/select%20user%20mobile.PNG">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/select%20user%20mobile.PNG">
+            </a>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20unit%20web.png">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20unit%20web.png">
+            </a>
+        </td>
+        <td>
+          <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/select%20unit%20mobile.PNG">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/select%20unit%20mobile.PNG">
+            </a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
 <table align="center" width="700">
 <thead>
 <tr>
