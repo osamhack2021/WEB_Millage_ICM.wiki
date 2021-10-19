@@ -36,6 +36,7 @@
 <b>모두를 위한 국방 커뮤니티, Millage</b>는 병사와 간부들, 또 병 상호간 소통할 수 있는 커뮤니티를 제공합니다. 부대별로 독립적인 다양한 게시판 및 일정 캘린더를 제공하여 정보 공유를 원활하게 하고, 설문/모집 기능을 이용해 활동에 필요한 인원들을 모을 수도 있습니다. 또, 사용자들간 1대1 채팅을 통해 서로 소통을 가능하게 하며, 시설 예약 시스템을 통하여 시설 관리를 편리하게 할 수 있도록 도와줍니다.
 
 ## 기능 설명
+ ※ 이미지를 클릭하면 확대된 원본 이미지를 확인할 수 있습니다.  
 <table>
   <tbody>
     <tr>
@@ -68,7 +69,7 @@
           </a>
         </div>
       </td>
-      <td width="40%">
+      <td width="45%">
         <div>
         - 부대별로 독립적인 게시판 제공<br>
         - 처음 부대 생성시 자동으로 기본 게시판 제공<br>
@@ -113,7 +114,7 @@
               src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/poll%20mobile.JPG">
           </a>
       </td>
-      <td width="40%">
+      <td width="45%">
         - 관리자가 설문 허용 시 설문 게시글 작성 가능<br>
         - 설문 내용 추가, 최종 결과 확인 가능<br>
       </td>
@@ -133,7 +134,7 @@
               src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/recruit%20mobile.JPG">
           </a>
       </td>
-      <td width="40%">
+      <td width="45%">
         - 관리자가 모집 허용 시 모집 게시글 작성 가능<br>
         - 모집 인원 설정 후 참여 인원 확인 가능<br>
       </td>
