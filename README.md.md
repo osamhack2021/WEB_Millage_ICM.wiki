@@ -199,7 +199,7 @@
 |:-------------------------------------------:|:-------------------------------------------:|
 |       [Material UI](https://mui.com/)       |   [tailwindcss](https://tailwindcss.com/)   |
 
-### 사용한 오픈 소스 (Used Open Source)
+### 기타 오픈 소스 (Other Open Source)
   - [argon2](https://github.com/ranisalt/node-argon2)
   - [fullcalendar](https://fullcalendar.io)
   - [moment](https://momentjs.com/)
