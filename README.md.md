@@ -564,42 +564,6 @@
 <table align="center" width="700">
 <thead>
 <tr>
-<th colspan="2" align="center">캘린더 페이지</td>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td width="500" align="center"><img src="https://git.io/J6Cjk" width=500></th>
-<td width="200" align="center"><img src="https://git.io/J6CjP" width=500></th>
-</tr>
-<tr>
-<td width="500" align="center">웹 화면</th>
-<td width="200" align="center">모바일 화면</th>
-</tr>
-</tbody>
-</table>
-
-<table align="center" width="700">
-<thead>
-<tr>
-<th colspan="2" align="center">캘린더 페이지</td>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td width="500" align="center"><img src="https://git.io/J6Cjk" width=500></th>
-<td width="200" align="center"><img src="https://git.io/J6CjP" width=500></th>
-</tr>
-<tr>
-<td width="500" align="center">웹 화면</th>
-<td width="200" align="center">모바일 화면</th>
-</tr>
-</tbody>
-</table>
-
-<table align="center" width="700">
-<thead>
-<tr>
 <th colspan="2" align="center">시설물 예약 페이지</td>
 </tr>
 </thead>
