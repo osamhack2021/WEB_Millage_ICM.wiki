@@ -43,20 +43,50 @@
 * 권장: Google Chrome 버젼 77 이상
 
 ## 기술 스택 (Technique Used) 
-### 서버 (back-end)
-  - [Ubuntu](https://ubuntu.com/), [Ngnix](https://www.nginx.com/), SSL
-  - [NodeJS v14](https://nodejs.org/) + [Typescript](https://www.typescriptlang.org/), [pm2](https://pm2.keymetrics.io/), [nodemon](https://nodemon.io/)
-  - [Express](https://expressjs.com/), [NestJS](https://nestjs.com/)
-    - [Socket.io](https://socket.io/), [Nodemailler](https://nodemailer.com/), [argon2](https://github.com/ranisalt/node-argon2)
-  - [MySQL](https://www.mysql.com/), [TypeORM](https://typeorm.io/)
+### 인프라 (Infra)
+| a                             | a                               | c   |
+|-------------------------------|---------------------------------|-----|
+| [Ubuntu](https://ubuntu.com/) | [Ngnix](https://www.nginx.com/) | SSL |
+
+### 협업 도구 (Cooperation Tool)
+| a      | b     |
+|--------|-------|
+| [Git](https://git-scm.com/) | [Github](https://github.com) |
+
+### 사용 언어 (Programing Language)
+| a      | b      |
+|--------|--------|
+| [Javascript](https://www.javascript.com/) | [Typescript](https://www.typescriptlang.org/) |
+
+### 서버 관리 도구(Server Management Tool)
+| a     | b   |
+|-------|-----|
+| [pm2](https://pm2.keymetrics.io/) | [nodemon](https://nodemon.io/) |
+
+### 서버 (Back-End)
+| a      | b      | c     | d   | e |
+|--------|--------|-------|-----|-----|
+| [Express](https://expressjs.com/) | [NestJS](https://nestjs.com/) | [Socket.io](https://socket.io/) | [Nodemailler](https://nodemailer.com/) | [argon2](https://github.com/ranisalt/node-argon2) |
+
+### 데이터베이스 (Database)
+| a      | b     |
+|--------|-------|
+| [MySQL](https://www.mysql.com/) | [TypeORM](https://typeorm.io/) |
  
-### 웹 (Front-end)
-  -  [React](https://reactjs.org/) + [Typescript](https://www.typescriptlang.org/)
-	  - [Redux](https://redux.js.org/), [Redux-saga](https://redux-saga.js.org/),
-  -  [Material UI](https://mui.com/), [tailwindcss](https://tailwindcss.com/)
+### 웹 어플리케이션 (Front-end)
+| a      | b      | c     |
+|--------|--------|----|
+| [React](https://reactjs.org/) | [Redux](https://redux.js.org/) | [Redux-saga](https://redux-saga.js.org/) |
+
+### 웹 디자인 (CSS)
+| a      | b      |
+|--------|--------|
+| [Material UI](https://mui.com/) | [tailwindcss](https://tailwindcss.com/) |
 
 ### 사용한 오픈 소스 (Used Open Source)
-  - [fullcalendar](https://fullcalendar.io), [moment](https://momentjs.com/), [react-calendar](https://projects.wojtekmaj.pl/react-calendar/), [react-hook-form](https://react-hook-form.com/), [tippy.js](https://atomiks.github.io/tippyjs/)
+| a      | b      | c     | d     | e     |
+|--------|--------|----|----|----|
+| [fullcalendar](https://fullcalendar.io) | [moment](https://momentjs.com/) | [react-calendar](https://projects.wojtekmaj.pl/react-calendar/) | [react-hook-form](https://react-hook-form.com/) | [tippy.js](https://atomiks.github.io/tippyjs/) |
 
 ## 프로젝트 사용법 (Getting Started) / 개발 시작하기
 
