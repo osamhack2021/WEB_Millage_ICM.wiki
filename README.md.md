@@ -46,8 +46,11 @@
         </td>
       </tr>
       <tr>
-        <td align="center">웹 화면</td>
-        <td align="center" width="20%">모바일 화면</td>
+        <td colspan="2">
+            <li>부대 단위 게시판 제공</li>
+            <li>부대관리자가 부대 생성시 기본 게시판 제공</li>
+            <li>부대관리자가 자유롭게 게시판 추가 / 수정 / 삭제</li>
+        </td>
       </tr>
       <tr>
         <td>
@@ -74,6 +77,16 @@
         <td align="center" width="20%">모바일 화면</td>
       </tr>
       <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+            <li>게시글 좋아요 버튼, 작성자에게 쪽지, 댓글 기능 탑재</li>
+            <li>댓글 작성시 답글 (대댓글) 작성 가능</li>
+            <li>댓글 좋아요, 댓글 작성자에게 메시지, 댓글 삭제 기능 탑재</li>
+        </td>
+      </tr>
+      <tr>
         <td align="center">
             <a
               href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/post%20web.png">
@@ -92,6 +105,15 @@
       <tr>
         <td align="center">웹 화면</td>
         <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+            <li>관리자가 설문 허용 시 설문 게시글 작성 가능</li>
+            <li>설문 내용 추가, 최종 결과 확인 가능</li>
+        </td>
       </tr>
       <tr>
         <td align="center">
@@ -114,6 +136,15 @@
         <td align="center" width="20%">모바일 화면</td>
       </tr>
       <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+            <li>관리자가 모집 허용 시 모집 게시글 작성 가능</li>
+            <li>모집 인원 설정 후 참여 인원 확인 가능</li>
+        </td>
+      </tr>
+      <tr>
         <td align="center">
             <a
               href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/recruit%20web.png">
@@ -131,6 +162,15 @@
       </tr>
       <tr>
         <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+       <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+            <li>자주 사용하는 게시판 즐겨찾기 설정 가능</li>
+        </td>
       </tr>
       <tr>
         <td colspan="2" align="center">
@@ -140,6 +180,9 @@
                 src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/star%20board%20web.png">
             </a>
         </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
       </tr>
     </tbody>
   </table>
