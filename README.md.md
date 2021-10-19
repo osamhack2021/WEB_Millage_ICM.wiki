@@ -503,6 +503,21 @@
 </tbody>
 </table>
 
+<th colspan="2" align="center">시설물 예약 페이지</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="500" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/1d.png" width=500></th>
+<td width="200" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/1m.png" width=500></th>
+</tr>
+<tr>
+<td width="500" align="center">웹 화면</th>
+<td width="200" align="center">모바일 화면</th>
+</tr>
+</tbody>
+</table>
+
 ## 컴퓨터 구성 / 필수 조건 안내 (Prerequisites)
 * ECMAScript 6 지원 브라우저 사용
 * 권장: Google Chrome 버젼 77 이상
