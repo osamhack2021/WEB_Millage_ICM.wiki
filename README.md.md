@@ -42,7 +42,7 @@
     <tr>
       <td colspan=3 align="center">
         <br>
-        <b> <h1>부대별 독립형 게시판</h1></b><br>
+        <b> <h1>부대단위 게시판</h1></b><br>
       </td>
     </tr>
     <tr>
