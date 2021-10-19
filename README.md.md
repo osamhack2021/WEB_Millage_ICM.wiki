@@ -560,7 +560,22 @@
       </tr>
     </tbody>
   </table>
+<table>
 
+<tbody>
+<tr colspan="2">
+<h2>캘린더 페이지</h2>
+</tr>
+<tr>
+<td width="80%" align="center"><img src="https://git.io/J6Cjk" width=500></th>
+<td width="20%" align="center"><img src="https://git.io/J6CjP" width=500></th>
+</tr>
+<tr>
+<td align="center">웹 화면</th>
+<td align="center">모바일 화면</th>
+</tr>
+</tbody>
+</table>
 <table>
 <tbody>
  <tr>
