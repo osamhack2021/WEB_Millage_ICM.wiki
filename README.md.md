@@ -341,6 +341,107 @@
       </tr>
     </tbody>
   </table>
+
+
+  <table>
+    <tbody>
+      <tr>
+        <td colspan=3 align="center">
+          <br>
+          <b> <h1>관리자 기능</h1></b><br>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td>
+          <div align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/manage%20board%20web.png">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/manage%20board%20web.png">
+            </a>
+          </div>
+        </td>
+        <td>
+          <div float="left">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/manage%20board%20mobile.PNG">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/manage%20board%20mobile.PNG">
+            </a>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td>
+          <div align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/add%20board%20web.png">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/add%20board%20web.png">
+            </a>
+          </div>
+        </td>
+        <td>
+          <div float="left">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/add%20board%20mobile.PNG">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/add%20board%20mobile.PNG">
+            </a>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/manage%20place%20web.png">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/manage%20place%20web.png">
+            </a>
+        </td>
+        <td>
+          <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/manage%20place%20mobile.PNG">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/manage%20place%20mobile.PNG">
+            </a>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td align="center">
+            <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/add%20place%20web.png">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/add%20place%20web.png">
+            </a>
+        </td>
+        <td>
+          <a
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/add%20place%20mobile.PNG">
+              <img width="100%" height="100%"
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/add%20place%20mobile.PNG">
+            </a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
 <table align="center" width="700">
 <thead>
 <tr>
