@@ -214,7 +214,7 @@
 6. Codespace 에서 작업 시 ```npx localtunnel --port 4000 --subdomain millage```로 proxy 서버 설정,<br>
   [Constants](https://github.com/osamhack2021/WEB_Millage_ICM/blob/main/WEB(FE)/src/constants/APIs.ts)의 서버를 해당 도메인으로 변경  
 
-## 서비스 이용 방법 (평일 17:00 ~ 23:00, 주말 09:00 ~ 23:00 운영) 
+## 서비스 이용 방법
 <b>1. 데스크탑 / WEB</b><br>
 https://millage.ml/ 웹사이트 접속 후 서비스 이용
 
