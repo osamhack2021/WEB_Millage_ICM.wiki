@@ -40,13 +40,8 @@
 <table>
     <tbody>
       <tr>
-        <td colspan="2" align="center">
-          <br>
-          <b> <h1>부대단위 게시판</h1></b><br>
-        </td>
-      </tr>
-      <tr>
         <td colspan="2">
+            <h2>부대 단위 게시판</h2>
             <li>부대 단위 게시판 제공</li>
             <li>부대관리자가 부대 생성시 기본 게시판 제공</li>
             <li>부대관리자가 자유롭게 게시판 추가 / 수정 / 삭제</li>
@@ -81,6 +76,7 @@
       </tr>
       <tr>
         <td colspan="2">
+            <h2>게시글 페이지</h2>
             <li>게시글 좋아요 버튼, 작성자에게 쪽지, 댓글 기능 탑재</li>
             <li>댓글 작성시 답글 (대댓글) 작성 가능</li>
             <li>댓글 좋아요, 댓글 작성자에게 메시지, 댓글 삭제 기능 탑재</li>
@@ -111,6 +107,7 @@
       </tr>
       <tr>
         <td colspan="2">
+            <h2>설문 게시글</h2>
             <li>관리자가 설문 허용 시 설문 게시글 작성 가능</li>
             <li>설문 내용 추가, 최종 결과 확인 가능</li>
         </td>
@@ -140,6 +137,7 @@
       </tr>
       <tr>
         <td colspan="2">
+            <h2>모집 게시글</h2>
             <li>관리자가 모집 허용 시 모집 게시글 작성 가능</li>
             <li>모집 인원 설정 후 참여 인원 확인 가능</li>
         </td>
@@ -169,6 +167,7 @@
       </tr>
       <tr>
         <td colspan="2">
+            <h2>게시판 즐겨찾기</h2>
             <li>자주 사용하는 게시판 즐겨찾기 설정 가능</li>
         </td>
       </tr>
@@ -196,6 +195,7 @@
       </tr>
      <tr>
         <td colspan="2">
+            <h2>실시간 메시지</h2>
             <li>같은 부대 사용자 / 관리자와 1대1 <b>실시간</b> 메시지 기능</li>
             <li>새로운 메시지 도착 시 Socket으로 실시간 반영</li>
         </td>
@@ -234,6 +234,7 @@
       </tr>
       <tr>
         <td colspan="2">
+            <h2>사용자 검색</h2>
             <li>같은 부대 소속 유저 검색 후 메시지 기능</li>
         </td>
       </tr>
@@ -270,7 +271,7 @@
       </tr>
       <tr>
         <td colspan="2">
-            <li>로그인 기능</li>
+            <h2>로그인 기능</h2>
         </td>
       </tr>
       <tr>
@@ -302,7 +303,7 @@
       </tr>
       <tr>
         <td colspan="2">
-            <li>회원가입 기능</li>
+            <h3>회원가입</h3>
             <li>아이디, 닉네임, 이메일 중복여부 자동 확인</li>
             <li>비밀번호 매치 여부 자동 확인</li>
         </td>
@@ -336,7 +337,7 @@
       </tr>
       <tr>
         <td colspan="2">
-            <li>회원 유형 선택</li>
+            <h3>회원 유형 선택</h3>
         </td>
       </tr>
       <tr>
@@ -364,7 +365,7 @@
       </tr>
       <tr>
         <td colspan="2">
-            <li>부대 선택 기능</li>
+            <h3>부대 선택</h3>
             <li>사용자: 생성된 부대 중 선택</li>
             <li>관리자: 생성된 부대 중 선택 혹은 새로운 부대명 입력 후 생성</li>
         </td>
@@ -394,7 +395,7 @@
       </tr>
       <tr>
         <td colspan="2">
-            <li>사용자 승인 기능</li>
+            <h3>사용자 승인</h3>
             <li>사용 신청한 사용자를 관리자가 승인 또는 반려</li>
             <li>유저의 권한 변경 역시 가능</li>
         </td>
@@ -424,7 +425,7 @@
       </tr>
       <tr>
         <td colspan="2">
-            <li>부대 승인 기능</li>
+            <h3>부대 승인</h3>
             <li>부대 생성을 신청한 부대 관리자를 최고 관리자가 승인 또는 반려</li>
         </td>
       </tr>
@@ -462,7 +463,7 @@
       </tr>
       <tr>
         <td colspan="2">
-            <li>부대 관리자 게시판 관리 기능</li>
+            <h3>게시판 관리 (부대 관리자)</h3>
             <li>부대에 존재하는 게시판을 생성, 수정, 또는 삭제</li>
         </td>
       </tr>
@@ -495,7 +496,7 @@
       </tr>
       <tr>
         <td colspan="2">
-            <li>부대 관리자 게시판 생성 화면</li>
+            <li>게시판 생성 (부대 관리자)</li>
         </td>
       </tr>
       <tr>
@@ -527,7 +528,7 @@
       </tr>
       <tr>
         <td colspan="2">
-             <li>부대 관리자 시설 관리 기능</li>
+            <h3>시설 관리 (부대 관리자)</h3>
             <li>부대에 존재하는 시설을 생성, 수정, 또는 삭제</li>
         </td>
       </tr>
@@ -556,7 +557,7 @@
       </tr>
       <tr>
         <td colspan="2">
-            <li>부대 관리자 시설 생성 화면</li>
+            <li>시설 생성 (부대 관리자)</li>
         </td>
       </tr>
       <tr>
@@ -588,118 +589,6 @@
 <tr>
 <td width="500" align="center"><img src="https://git.io/J6Cjk" width=500></th>
 <td width="200" align="center"><img src="https://git.io/J6CjP" width=500></th>
-</tr>
-<tr>
-<td width="500" align="center">웹 화면</th>
-<td width="200" align="center">모바일 화면</th>
-</tr>
-</tbody>
-</table>
-
-<table align="center" width="700">
-<thead>
-<tr>
-<th colspan="2" align="center">캘린더 페이지</td>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td width="500" align="center"><img src="https://git.io/J6Cjk" width=500></th>
-<td width="200" align="center"><img src="https://git.io/J6CjP" width=500></th>
-</tr>
-<tr>
-<td width="500" align="center">웹 화면</th>
-<td width="200" align="center">모바일 화면</th>
-</tr>
-</tbody>
-</table>
-
-<table align="center" width="700">
-<thead>
-<tr>
-<th colspan="2" align="center">시설물 예약 페이지</td>
-</tr>
-</thead>
-<tbody>
- <tr>
-        <td colspan="2"><br/></td>
-      </tr>
-      <tr>
-        <td colspan="2">
-            <li>시설물 선택, 해당 시설물 특이사항 확인</li>
-            <li>시설물 예약 현황 확인</li>
-        </td>
-      </tr>
-<tr>
-<td width="500" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/1d.png" width=500></th>
-<td width="200" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/1m.png" width=500></th>
-</tr>
-<tr>
-<td width="500" align="center">웹 화면</th>
-<td width="200" align="center">모바일 화면</th>
-</tr>
- <tr>
-        <td colspan="2"><br/></td>
-      </tr>
-      <tr>
-        <td colspan="2">
-            <li>신청 버튼 클릭, 예약 신청 팝업 확인</li>
-            <li>날짜 선택, 시간 작성, 내용 기업 후 추가 버튼 클릭</li>
-        </td>
-      </tr>
-<tr>
-<td width="500" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/2d.png" width=500></th>
-<td width="200" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/2m.png" width=500></th>
-</tr>
-<tr>
-<td width="500" align="center">웹 화면</th>
-<td width="200" align="center">모바일 화면</th>
-</tr>
- <tr>
-        <td colspan="2"><br/></td>
-      </tr>
-      <tr>
-        <td colspan="2">
-            <li>삭제 버튼 클릭</li>
-            <li>예약 취소를 원하는 날짜 선택</il>
-        </td>
-      </tr>
-<tr>
-<td width="500" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/3d.png" width=500></th>
-<td width="200" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/3m.png" width=500></th>
-</tr>
-<tr>
-<td width="500" align="center">웹 화면</th>
-<td width="200" align="center">모바일 화면</th>
-</tr>
- <tr>
-        <td colspan="2"><br/></td>
-      </tr>
-      <tr>
-        <td colspan="2">
-            <li>해당 일자 예약 확인</li>
-            <li>삭제를 원하는 예약 선택</li>
-        </td>
-      </tr>
-<tr>
-<td width="500" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/4d.png" width=500></th>
-<td width="200" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/4m.png" width=500></th>
-</tr>
-<tr>
-<td width="500" align="center">웹 화면</th>
-<td width="200" align="center">모바일 화면</th>
-</tr>
- <tr>
-        <td colspan="2"><br/></td>
-      </tr>
-      <tr>
-        <td colspan="2">
-            <li>예약 내역 확인 후 삭제</li>
-        </td>
-      </tr>
-<tr>
-<td width="500" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/5d.png" width=500></th>
-<td width="200" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/5m.png" width=500></th>
 </tr>
 <tr>
 <td width="500" align="center">웹 화면</th>
