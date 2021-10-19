@@ -37,39 +37,116 @@
 
 ## 기능 설명
 <table>
-	<tbody>
-		<tr>
-			<td colspan=3>
-				<br>
-				<b>ㆍ 부대별 독립적인 게시판</b><br>
-				<br>
-			</td>
-		</tr>
-		<tr>
-			<td>
-				<div align="center">
-					<a href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board%20web.png">
-						<img width="70%" height="70%"
-							src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board%20web.png">
-					</a>
-				</div>
-			</td>
-			<td>
-				<a href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board%20web.png">
-					<img width="100%" height="100%"
-						src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board%20mobile.JPG">
-				</a>
-			</td>
-			<td width="40%">
-				- 부대별로 독립적인 게시판 제공<br>
-				- 처음 부대 생성시 자동으로 기본 게시판 제공<br>
-				- 부대 관리자가 자유롭게 게시판 추가 / 수정 / 삭제 가능<br>
-				- 관리자만 글을 쓸 수 있는 관리자 게시판 생성 가능<br>
-				- 댓글, 좋아요, 쪽지 보내기 기능 기본 제공<br>
-				- 게시판 마다 설문, 모집이 가능하도록 커스터마이징 가능<br>
-			</td>
-		</tr>
-	</tbody>
+  <tbody>
+    <tr>
+      <td colspan=3>
+        <br>
+        <b>ㆍ 부대별 독립적인 게시판</b><br>
+        <br>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <div>
+          <a
+            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/board%20web.png">
+            <img width="70%" height="70%"
+              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/board%20web.png">
+          </a>
+        </div>
+      </td>
+      <td>
+        <div>
+          <a
+            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/board%20mobile.JPG">
+            <img width="100%" height="100%"
+              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/board%20mobile.JPG">
+          </a>
+        </div>
+      </td>
+      <td width="40%">
+        <div>
+        - 부대별로 독립적인 게시판 제공<br>
+        - 처음 부대 생성시 자동으로 기본 게시판 제공<br>
+        - 부대 관리자가 자유롭게 게시판 추가 / 수정 / 삭제 가능<br>
+        - 관리자만 글을 쓸 수 있는 관리자 게시판 생성 가능<br>
+      </div>
+      </td>
+    </tr>
+    <tr>
+      <td>
+          <a
+            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/post%20web.png">
+            <img width="70%" height="70%"
+              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/post%20web.png">
+          </a>
+      </td>
+      <td>
+        <a
+            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/post%20mobile.JPG">
+            <img width="100%" height="100%"
+              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/post%20mobile.JPG">
+          </a>
+      </td>
+      <td width="40%">
+        - 게시글 좋아요 버튼, 작성자에게 쪽지, 댓글 기능 탑재
+        - 댓글 작성시 답글 (대댓글) 작성 가능
+        - 댓글 좋아요 기능, 댓글 작성자에게 쪽지 보내기 기능, 댓글 삭제기능 탑재
+      </td>
+    </tr>
+    <tr>
+      <td>
+          <a
+            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/poll%20web.png">
+            <img width="70%" height="70%"
+              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/poll%20web.png">
+          </a>
+      </td>
+      <td>
+          <a
+            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/poll%20mobile.JPG">
+            <img width="100%" height="100%"
+              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/poll%20mobile.JPG">
+          </a>
+      </td>
+      <td width="40%">
+        - 관리자가 설문 허용 시 설문 게시글 작성 가능
+        - 설문 내용 추가, 최종 결과 확인 가능
+      </td>
+    </tr>
+    <tr>
+      <td>
+          <a
+            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/recruit%20web.png">
+            <img width="70%" height="70%"
+              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/recruit%20web.png">
+          </a>
+      </td>
+      <td>
+          <a
+            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/recruit%20mobile.JPG">
+            <img width="100%" height="100%"
+              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/recruit%20mobile.JPG">
+          </a>
+      </td>
+      <td width="40%">
+        - 관리자가 모집 허용 시 모집 게시글 작성 가능
+        - 모집 인원 설정 후 참여 인원 확인 가능
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">
+          <a
+            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/star%20board%20web.png">
+            <img width="80%" height="80%"
+              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board/star%20board%20web.png">
+          </a>
+      </td>
+      <td width="40%">
+        - (웹) 자주 사용하는 게시판 즐겨찾기 설정 가능
+      </td>
+    </tr>
+  </tbody>
 </table>
 
 ## 컴퓨터 구성 / 필수 조건 안내 (Prerequisites)
