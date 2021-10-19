@@ -306,16 +306,16 @@
       <tr>
         <td align="center">
             <a
-              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20user%20web.png">
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20user%20web.PNG">
               <img width="100%" height="100%"
-                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20user%20web.png">
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20user%20web.PNG">
             </a>
         </td>
         <td>
           <a
-              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/select%20user%20mobile.PNG">
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20user%20mobile.PNG">
               <img width="100%" height="100%"
-                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/select%20user%20mobile.PNG">
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20user%20mobile.PNG">
             </a>
         </td>
       </tr>
@@ -326,16 +326,16 @@
       <tr>
         <td align="center">
             <a
-              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20unit%20web.png">
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20unit%20web.PNG">
               <img width="100%" height="100%"
-                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20unit%20web.png">
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20unit%20web.PNG">
             </a>
         </td>
         <td>
           <a
-              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/select%20unit%20mobile.PNG">
+              href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20unit%20mobile.PNG">
               <img width="100%" height="100%"
-                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/select%20unit%20mobile.PNG">
+                src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20unit%20mobile.PNG">
             </a>
         </td>
       </tr>
