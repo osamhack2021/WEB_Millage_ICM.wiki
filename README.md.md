@@ -561,12 +561,7 @@
     </tbody>
   </table>
 
-<table align="center" width="700">
-<thead>
-<tr>
-<th colspan="2" align="center">시설물 예약 페이지</td>
-</tr>
-</thead>
+<table>
 <tbody>
  <tr>
         <td colspan="2"><br/></td>
@@ -579,12 +574,12 @@
         </td>
       </tr>
 <tr>
-<td width="500" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/1d.png" width=500></th>
-<td width="200" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/1m.png" width=500></th>
+<td align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/1d.png" width=500></th>
+<td align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/1m.png" width=500></th>
 </tr>
 <tr>
-<td width="500" align="center">웹 화면</th>
-<td width="200" align="center">모바일 화면</th>
+<td align="center" width="80%">웹 화면</th>
+<td align="center" width="20%">모바일 화면</th>
 </tr>
  <tr>
         <td colspan="2"><br/></td>
@@ -597,12 +592,12 @@
         </td>
       </tr>
 <tr>
-<td width="500" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/2d.png" width=500></th>
-<td width="200" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/2m.png" width=500></th>
+<td align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/2d.png" width=500></th>
+<td align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/2m.png" width=500></th>
 </tr>
 <tr>
-<td width="500" align="center">웹 화면</th>
-<td width="200" align="center">모바일 화면</th>
+<td align="center">웹 화면</th>
+<td align="center">모바일 화면</th>
 </tr>
  <tr>
         <td colspan="2"><br/></td>
@@ -615,12 +610,12 @@
         </td>
       </tr>
 <tr>
-<td width="500" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/3d.png" width=500></th>
-<td width="200" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/3m.png" width=500></th>
+<td align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/3d.png" width=500></th>
+<td align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/3m.png" width=500></th>
 </tr>
 <tr>
-<td width="500" align="center">웹 화면</th>
-<td width="200" align="center">모바일 화면</th>
+<td align="center">웹 화면</th>
+<td align="center">모바일 화면</th>
 </tr>
  <tr>
         <td colspan="2"><br/></td>
@@ -633,12 +628,12 @@
         </td>
       </tr>
 <tr>
-<td width="500" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/4d.png" width=500></th>
-<td width="200" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/4m.png" width=500></th>
+<td align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/4d.png" width=500></th>
+<td align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/4m.png" width=500></th>
 </tr>
 <tr>
-<td width="500" align="center">웹 화면</th>
-<td width="200" align="center">모바일 화면</th>
+<td align="center">웹 화면</th>
+<td align="center">모바일 화면</th>
 </tr>
  <tr>
         <td colspan="2"><br/></td>
@@ -650,12 +645,12 @@
         </td>
       </tr>
 <tr>
-<td width="500" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/5d.png" width=500></th>
-<td width="200" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/5m.png" width=500></th>
+<td align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/5d.png" width=500></th>
+<td align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/5m.png" width=500></th>
 </tr>
 <tr>
-<td width="500" align="center">웹 화면</th>
-<td width="200" align="center">모바일 화면</th>
+<td align="center">웹 화면</th>
+<td align="center">모바일 화면</th>
 </tr>
 </tbody>
 </table>
