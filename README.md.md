@@ -43,16 +43,20 @@
 * 권장: Google Chrome 버젼 77 이상
 
 ## 기술 스택 (Technique Used) 
-### Server(back-end)
- - NodeJS v14 + Typescript
- - Express, NestJS, TypeORM 
- - MySQL
- - Ubuntu, Ngnix, SSL, pm2
+### 서버 (back-end)
+  - [Ubuntu](https://ubuntu.com/), [Ngnix](https://www.nginx.com/), SSL
+  - [NodeJS v14](https://nodejs.org/) + [Typescript](https://www.typescriptlang.org/), [pm2](https://pm2.keymetrics.io/), [nodemon](https://nodemon.io/)
+  - [Express](https://expressjs.com/), [NestJS](https://nestjs.com/)
+    - [Socket.io](https://socket.io/), [Nodemailler](https://nodemailer.com/), [argon2](https://github.com/ranisalt/node-argon2)
+  - [MySQL](https://www.mysql.com/), [TypeORM](https://typeorm.io/)
  
-### Front-end
- -  React JS + TypeScript
-     - Redux, Redux-saga,
- -  Material UI
+### 웹 (Front-end)
+  -  [React](https://reactjs.org/) + [Typescript](https://www.typescriptlang.org/)
+	  - [Redux](https://redux.js.org/), [Redux-saga](https://redux-saga.js.org/),
+  -  [Material UI](https://mui.com/), [tailwindcss](https://tailwindcss.com/)
+
+### 사용한 오픈 소스 (Used Open Source)
+  - [fullcalendar](https://fullcalendar.io), [moment](https://momentjs.com/), [react-calendar](https://projects.wojtekmaj.pl/react-calendar/), [react-hook-form](https://react-hook-form.com/), [tippy.js](https://atomiks.github.io/tippyjs/)
 
 ## 프로젝트 사용법 (Getting Started) / 개발 시작하기
 
@@ -61,10 +65,9 @@
 1. Millage Project 클론 - ```git clone https://github.com/osamhack2021/WEB_Millage_ICM.git```  
 2. 프로젝트 디렉토리로 이동후 ```yarn install```
 3. ```yarn client-start```로 React Application 실행
-4. 프로젝트 디렉토리에 ormconfig.json 추가, db 정보 입력.
+4. WEB(BE) 디렉토리에 ormconfig.json 추가, db 정보 입력.
 5. ```yarn server-start```로 Nodejs 서버 실행
-6. 개발완료 후 배포 시 ```yarn build:dist```로 최종 배포용 빌드 진행 
-7. Codespace 에서 작업 시 ```npx localtunnel --port 4000 --subdomain millage```로 proxy 서버 설정,<br>
+6. Codespace 에서 작업 시 ```npx localtunnel --port 4000 --subdomain millage```로 proxy 서버 설정,<br>
   [Constants](https://github.com/osamhack2021/WEB_Millage_ICM/blob/main/WEB(FE)/src/constants/APIs.ts)의 서버를 해당 도메인으로 변경  
 
 ## 서비스 이용 방법 (평일 17:00 ~ 23:00, 주말 09:00 ~ 23:00 운영) 
@@ -76,7 +79,7 @@ https://millage.ml/ 웹사이트 접속 후 서비스 이용
 또는 브라우저 어플리케이션에서 https://millage.ml/ 웹사이트 접속
  
 ## 서비스 플로우 
-<img src="https://github.com/osamhack2021/WEB_Millage_ICM/blob/main/docs/Flow Diagram.drawio.svg">
+<img src="https://github.com/osamhack2021/WEB_Millage_ICM/blob/main/docs/Flow%20Diagram.svg">
 
 ## 밀리터리 빌리지 기대 효과
   - 규모에 상관없는 독립적 부대 커뮤니티 생성 / 운영 →  '육군훈련소 대신 전해드립니다' 같은 개인 운영 커뮤니티 의존성 필요 x
@@ -100,7 +103,9 @@ https://millage.ml/ 웹사이트 접속 후 서비스 이용
 </thead>
 <tbody>
 <tr>
-<td width="100" align="center"></td>
+<td width="100" align="center">
+	<img src="https://user-images.githubusercontent.com/31975515/137883696-1e2b7ae4-31fc-46fa-8fd5-b8fe6bf3680d.jpg">
+</td>
 <td width="100" align="center">박은찬</td>
 <td width="150">풀스택 개발<br>DM/사용자 기능<br>서버 환경 구축<br></td>
 <td width="100" align="center">
@@ -139,7 +144,9 @@ https://millage.ml/ 웹사이트 접속 후 서비스 이용
 </td>
 </tr>
 <tr>
-<td width="100" align="center"></td>
+<td width="100" align="center">
+	<img src="https://user-images.githubusercontent.com/26620458/137883828-11c37b1c-e94f-4839-9484-328381327506.jpg"/>
+</td>
 <td width="100" align="center">최성흠</td>
 <td width="150">백엔드 개발<br>REST API 구현<br>DB 구조 설계<br></td>
 <td width="100" align="center">
