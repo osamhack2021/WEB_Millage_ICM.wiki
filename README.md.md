@@ -194,9 +194,11 @@
           <b> <h1>메시지</h1></b><br>
         </td>
       </tr>
-      <tr>
-        <td align="center">웹 화면</td>
-        <td align="center" width="20%">모바일 화면</td>
+     <tr>
+        <td colspan="2">
+            <li>같은 부대 사용자 / 관리자와 1대1 <b>실시간</b> 메시지 기능</li>
+            <li>새로운 메시지 도착 시 Socket으로 실시간 반영</li>
+        </td>
       </tr>
       <tr>
         <td>
@@ -227,6 +229,14 @@
         <td align="center">웹 화면</td>
         <td align="center" width="20%">모바일 화면</td>
       </tr>
+       <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+            <li>같은 부대 소속 유저 검색 후 메시지 기능</li>
+        </td>
+      </tr>
       <tr>
         <td align="center">
             <a
@@ -243,6 +253,10 @@
             </a>
         </td>
       </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
     </tbody>
   </table>
 
@@ -255,8 +269,9 @@
         </td>
       </tr>
       <tr>
-        <td align="center">웹 화면</td>
-        <td align="center" width="20%">모바일 화면</td>
+        <td colspan="2">
+            <li>로그인 기능</li>
+        </td>
       </tr>
       <tr>
         <td>
@@ -283,6 +298,16 @@
         <td align="center" width="20%">모바일 화면</td>
       </tr>
       <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+            <li>회원가입 기능</li>
+            <li>아이디, 닉네임, 이메일 중복여부 자동 확인</li>
+            <li>비밀번호 매치 여부 자동 확인</li>
+        </td>
+      </tr>
+      <tr>
         <td>
           <div align="center">
             <a
@@ -306,6 +331,14 @@
         <td align="center">웹 화면</td>
         <td align="center" width="20%">모바일 화면</td>
       </tr>
+       <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+            <li>회원 유형 선택</li>
+        </td>
+      </tr>
       <tr>
         <td align="center">
             <a
@@ -325,6 +358,16 @@
       <tr>
         <td align="center">웹 화면</td>
         <td align="center" width="20%">모바일 화면</td>
+      </tr>
+      <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+            <li>부대 선택 기능</li>
+            <li>사용자: 생성된 부대 중 선택</li>
+            <li>관리자: 생성된 부대 중 선택 혹은 새로운 부대명 입력 후 생성</li>
+        </td>
       </tr>
       <tr>
         <td align="center">
@@ -347,6 +390,16 @@
         <td align="center" width="20%">모바일 화면</td>
       </tr>
       <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+            <li>사용자 승인 기능</li>
+            <li>사용 신청한 사용자를 관리자가 승인 또는 반려</li>
+            <li>유저의 권한 변경 역시 가능</li>
+        </td>
+      </tr>
+      <tr>
         <td align="center">
             <a
               href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/user/accept%20user%20web.PNG">
@@ -366,6 +419,15 @@
         <td align="center">웹 화면</td>
         <td align="center" width="20%">모바일 화면</td>
       </tr>
+       <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+            <li>부대 승인 기능</li>
+            <li>부대 생성을 신청한 부대 관리자를 최고 관리자가 승인 또는 반려</li>
+        </td>
+      </tr>
       <tr>
         <td align="center">
             <a
@@ -382,6 +444,10 @@
             </a>
         </td>
       </tr>
+      <tr>
+        <td align="center">웹 화면</td>
+        <td align="center" width="20%">모바일 화면</td>
+      </tr>
     </tbody>
   </table>
 
@@ -395,8 +461,10 @@
         </td>
       </tr>
       <tr>
-        <td align="center">웹 화면</td>
-        <td align="center" width="20%">모바일 화면</td>
+        <td colspan="2">
+            <li>부대 관리자 게시판 관리 기능</li>
+            <li>부대에 존재하는 게시판을 생성, 수정, 또는 삭제</li>
+        </td>
       </tr>
       <tr>
         <td>
@@ -421,6 +489,14 @@
       <tr>
         <td align="center">웹 화면</td>
         <td align="center" width="20%">모바일 화면</td>
+      </tr>
+       <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+            <li>부대 관리자 게시판 생성 화면</li>
+        </td>
       </tr>
       <tr>
         <td>
@@ -447,6 +523,15 @@
         <td align="center" width="20%">모바일 화면</td>
       </tr>
       <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+             <li>부대 관리자 시설 관리 기능</li>
+            <li>부대에 존재하는 시설을 생성, 수정, 또는 삭제</li>
+        </td>
+      </tr>
+      <tr>
         <td align="center">
             <a
               href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/admin/manage%20place%20web.png">
@@ -465,6 +550,14 @@
       <tr>
         <td align="center">웹 화면</td>
         <td align="center" width="20%">모바일 화면</td>
+      </tr>
+       <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+            <li>부대 관리자 시설 생성 화면</li>
+        </td>
       </tr>
       <tr>
         <td align="center">
