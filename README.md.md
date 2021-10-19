@@ -187,12 +187,6 @@
   </table>
   <table>
     <tbody>
-      <tr>
-        <td colspan=3 align="center">
-          <br>
-          <b> <h1>메시지</h1></b><br>
-        </td>
-      </tr>
      <tr>
         <td colspan="2">
             <h2>실시간 메시지</h2>
@@ -263,12 +257,6 @@
 
   <table>
     <tbody>
-      <tr>
-        <td colspan=3 align="center">
-          <br>
-          <b> <h1>유저 기능</h1></b><br>
-        </td>
-      </tr>
       <tr>
         <td colspan="2">
             <h2>로그인 기능</h2>
@@ -456,12 +444,6 @@
   <table>
     <tbody>
       <tr>
-        <td colspan=3 align="center">
-          <br>
-          <b> <h1>관리자 기능</h1></b><br>
-        </td>
-      </tr>
-      <tr>
         <td colspan="2">
             <h3>게시판 관리 (부대 관리자)</h3>
             <li>부대에 존재하는 게시판을 생성, 수정, 또는 삭제</li>
@@ -496,7 +478,7 @@
       </tr>
       <tr>
         <td colspan="2">
-            <li>게시판 생성 (부대 관리자)</li>
+            <h2>게시판 생성 (부대 관리자)</h2>
         </td>
       </tr>
       <tr>
@@ -557,7 +539,7 @@
       </tr>
       <tr>
         <td colspan="2">
-            <li>시설 생성 (부대 관리자)</li>
+            <h2>시설 생성 (부대 관리자)</h2>
         </td>
       </tr>
       <tr>
