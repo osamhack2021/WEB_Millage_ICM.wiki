@@ -61,9 +61,10 @@
 1. Millage Project 클론 - ```git clone https://github.com/osamhack2021/WEB_Millage_ICM.git```  
 2. 프로젝트 디렉토리로 이동후 ```yarn install```
 3. ```yarn client-start```로 React Application 실행
-4. WEB(BE) 디렉토리에 ormconfig.json 추가, db 정보 입력.
+4. 프로젝트 디렉토리에 ormconfig.json 추가, db 정보 입력.
 5. ```yarn server-start```로 Nodejs 서버 실행
-6. Codespace 에서 작업 시 ```npx localtunnel --port 4000 --subdomain millage```로 proxy 서버 설정,<br>
+6. 개발완료 후 배포 시 ```yarn build:dist```로 최종 배포용 빌드 진행 
+7. Codespace 에서 작업 시 ```npx localtunnel --port 4000 --subdomain millage```로 proxy 서버 설정,<br>
   [Constants](https://github.com/osamhack2021/WEB_Millage_ICM/blob/main/WEB(FE)/src/constants/APIs.ts)의 서버를 해당 도메인으로 변경  
 
 ## 서비스 이용 방법 (평일 17:00 ~ 23:00, 주말 09:00 ~ 23:00 운영) 
