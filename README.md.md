@@ -317,7 +317,9 @@ https://millage.ml/ 웹사이트 접속 후 서비스 이용
 </td>
 </tr>
 <tr>
-<td width="100" align="center"></td>
+<td width="100" align="center">
+	<img src="https://avatars.githubusercontent.com/u/46237722?s=400&u=6ca917fc6abd663390662853955925efdeaf27b1&v=4">
+</td>
 <td width="100" align="center">황인규</td>
 <td width="150">프론트엔드 개발<br>캘린더/시설예약<br></td>
 <td width="100" align="center">
