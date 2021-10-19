@@ -153,6 +153,72 @@
     </tr>
   </tbody>
 </table>
+<table>
+  <tbody>
+    <tr>
+      <td colspan=3 align="center">
+        <br>
+        <b> <h1>메시지</h1></b><br>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">웹 화면</td>
+      <td align="center" width="20%">모바일 화면</td>
+      <td width="30%">기능</td>
+    </tr>
+    <tr>
+      <td>
+        <div align="center">
+          <a
+            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20web.png">
+            <img width="100%" height="100%"
+              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20web.png">
+          </a>
+        </div>
+      </td>
+      <td>
+        <div float="left">
+          <a
+            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20mobile%201.PNG">
+            <img width="48%" height="50%"
+              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20mobile%201.PNG">
+          </a>
+          <a
+            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20mobile%202.PNG">
+            <img width="48%" height="50%"
+              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20mobile%202.PNG">
+          </a>
+        </div>
+      </td>
+      <td>
+        <div>
+        - 부대 사용자간 <b>실시간 메시지</b> 기능 제공<br>
+        - 일반 사용자 및 관리자와 소통 가능
+      </div>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+          <a
+            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20search%20web.PNG">
+            <img width="100%" height="100%"
+              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20search%20web.PNG">
+          </a>
+      </td>
+      <td>
+        <a
+            href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20search%20mobile.PNG">
+            <img width="100%" height="100%"
+              src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/DM/dm%20search%20mobile.PNG">
+          </a>
+      </td>
+      <td>
+        - 부대 내 사용자 검색 가능<br>
+        - 게시글 혹은 사용자 검색을 통해 부대 누구와든 연락 가능
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## 컴퓨터 구성 / 필수 조건 안내 (Prerequisites)
 * ECMAScript 6 지원 브라우저 사용
