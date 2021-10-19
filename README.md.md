@@ -36,7 +36,41 @@
 <b>모두를 위한 국방 커뮤니티, Millage</b>는 병사와 간부들, 또 병 상호간 소통할 수 있는 커뮤니티를 제공합니다. 부대별로 독립적인 다양한 게시판 및 일정 캘린더를 제공하여 정보 공유를 원활하게 하고, 설문/모집 기능을 이용해 활동에 필요한 인원들을 모을 수도 있습니다. 또, 사용자들간 1대1 채팅을 통해 서로 소통을 가능하게 하며, 시설 예약 시스템을 통하여 시설 관리를 편리하게 할 수 있도록 도와줍니다.
 
 ## 기능 설명
- - To be Added
+<table>
+	<tbody>
+		<tr>
+			<td colspan=3>
+				<br>
+				<b>ㆍ 부대별 독립적인 게시판</b><br>
+				<br>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<div align="center">
+					<a href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board%20web.png">
+						<img width="70%" height="70%"
+							src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board%20web.png">
+					</a>
+				</div>
+			</td>
+			<td>
+				<a href="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board%20web.png">
+					<img width="100%" height="100%"
+						src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/board%20mobile.JPG">
+				</a>
+			</td>
+			<td width="40%">
+				- 부대별로 독립적인 게시판 제공<br>
+				- 처음 부대 생성시 자동으로 기본 게시판 제공<br>
+				- 부대 관리자가 자유롭게 게시판 추가 / 수정 / 삭제 가능<br>
+				- 관리자만 글을 쓸 수 있는 관리자 게시판 생성 가능<br>
+				- 댓글, 좋아요, 쪽지 보내기 기능 기본 제공<br>
+				- 게시판 마다 설문, 모집이 가능하도록 커스터마이징 가능<br>
+			</td>
+		</tr>
+	</tbody>
+</table>
 
 ## 컴퓨터 구성 / 필수 조건 안내 (Prerequisites)
 * ECMAScript 6 지원 브라우저 사용
