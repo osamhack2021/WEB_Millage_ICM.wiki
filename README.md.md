@@ -180,9 +180,9 @@
 |      [pm2](https://pm2.keymetrics.io/)      |        [nodemon](https://nodemon.io/)       |
 
 ### 서버 (Back-End)
-| <img src="https://git.io/J6nzg" height=100> | <img src="https://git.io/J6ce3" height=100> | <img src="https://git.io/J6ceV" height=100> |
-|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-|      [Express](https://expressjs.com/)      |        [NestJS](https://nestjs.com/)        |       [Socket.io](https://socket.io/)       |
+| <img src="https://git.io/J6cGB" height=100> | <img src="https://git.io/J6nzg" height=100> | <img src="https://git.io/J6ce3" height=100> | <img src="https://git.io/J6ceV" height=100> |
+|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
+|     [Nodejs V14](https://nodejs.org/ko/)    |      [Express](https://expressjs.com/)      |        [NestJS](https://nestjs.com/)        |       [Socket.io](https://socket.io/)       |
 
 ### 데이터베이스 (Database)
 | <img src="https://git.io/J6ngD" height=100> | <img src="https://git.io/J6cfG" height=100> |
