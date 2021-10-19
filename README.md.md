@@ -579,6 +579,123 @@
 </tbody>
 </table>
 
+<table align="center" width="700">
+<thead>
+<tr>
+<th colspan="2" align="center">캘린더 페이지</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="500" align="center"><img src="https://git.io/J6Cjk" width=500></th>
+<td width="200" align="center"><img src="https://git.io/J6CjP" width=500></th>
+</tr>
+<tr>
+<td width="500" align="center">웹 화면</th>
+<td width="200" align="center">모바일 화면</th>
+</tr>
+</tbody>
+</table>
+
+<table align="center" width="700">
+<thead>
+<tr>
+<th colspan="2" align="center">시설물 예약 페이지</td>
+</tr>
+</thead>
+<tbody>
+ <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+        <h2>시설물 예약 현황 페이지</h2>
+            <li>시설물 선택, 해당 시설물 특이사항 확인</li>
+            <li>시설물 예약 현황 확인</li>
+        </td>
+      </tr>
+<tr>
+<td width="500" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/1d.png" width=500></th>
+<td width="200" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/1m.png" width=500></th>
+</tr>
+<tr>
+<td width="500" align="center">웹 화면</th>
+<td width="200" align="center">모바일 화면</th>
+</tr>
+ <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+        <h2>신청 페이지</h2>
+            <li>신청 버튼 클릭, 예약 신청 팝업 확인</li>
+            <li>날짜 선택, 시간 작성, 내용 기업 후 추가 버튼 클릭</li>
+        </td>
+      </tr>
+<tr>
+<td width="500" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/2d.png" width=500></th>
+<td width="200" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/2m.png" width=500></th>
+</tr>
+<tr>
+<td width="500" align="center">웹 화면</th>
+<td width="200" align="center">모바일 화면</th>
+</tr>
+ <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+        <h2>삭제 페이지 1</h2>
+            <li>삭제 버튼 클릭</li>
+            <li>예약 취소를 원하는 날짜 선택</il>
+        </td>
+      </tr>
+<tr>
+<td width="500" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/3d.png" width=500></th>
+<td width="200" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/3m.png" width=500></th>
+</tr>
+<tr>
+<td width="500" align="center">웹 화면</th>
+<td width="200" align="center">모바일 화면</th>
+</tr>
+ <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+        <h2>삭제 페이지 2</h2>
+            <li>해당 일자 예약 확인</li>
+            <li>삭제를 원하는 예약 선택</li>
+        </td>
+      </tr>
+<tr>
+<td width="500" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/4d.png" width=500></th>
+<td width="200" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/4m.png" width=500></th>
+</tr>
+<tr>
+<td width="500" align="center">웹 화면</th>
+<td width="200" align="center">모바일 화면</th>
+</tr>
+ <tr>
+        <td colspan="2"><br/></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+        <h2>삭제 페이지 3</h2>
+            <li>예약 내역 확인 후 삭제</li>
+        </td>
+      </tr>
+<tr>
+<td width="500" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/5d.png" width=500></th>
+<td width="200" align="center"><img src="https://raw.githubusercontent.com/osamhack2021/WEB_Millage_ICM/main/docs/README/reservation/5m.png" width=500></th>
+</tr>
+<tr>
+<td width="500" align="center">웹 화면</th>
+<td width="200" align="center">모바일 화면</th>
+</tr>
+</tbody>
+</table>
+
 ## 컴퓨터 구성 / 필수 조건 안내 (Prerequisites)
 * ECMAScript 6 지원 브라우저 사용
 * 권장: Google Chrome 버젼 77 이상
