@@ -14,6 +14,8 @@
 		<img width="250" alt="issues" src="https://user-images.githubusercontent.com/31975515/137825091-75a70fd4-47f8-4b95-ad22-67699ccb1fa6.png">
 	</a>
 </p>
+<h3><a href="https://github.com/osamhack2021/WEB_Millage_ICM#readme">README.md로 이동</a></h3>
+
 <h2>Table of Contents</h2>
 <a href="https://github.com/osamhack2021/WEB_Millage_ICM/wiki/1.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C">1. 프로젝트 소개</a><br/><br/> 
 <a href="https://github.com/osamhack2021/WEB_Millage_ICM/wiki/2.-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85">2. 기능 설명</a><br/><br/> 
