@@ -1,5 +1,6 @@
-
 # OSS Notice | WEB\_Millage\_ICM #
+
+(카카오 Olive 서비스를 이용한 자체적인 라이센스 검토 결과입니다)
 
 This application is Copyright © [OSAM Hack 2021 - ICM](https://github.com/osamhack2021/WEB_Millage_ICM). All rights reserved.
 
