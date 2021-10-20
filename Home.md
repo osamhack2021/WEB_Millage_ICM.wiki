@@ -1,1 +1,2 @@
-Welcome to the WEB_Millage_ICM wiki!
+### 모두를 위한 국방 커뮤니티, Millage 위키 페이지에 오신걸 환영합니다.
+
