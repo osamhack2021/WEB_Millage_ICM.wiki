@@ -7,6 +7,9 @@
 	<a href="https://millage.ml/">
 		<img width="250" alt="demo" src="https://user-images.githubusercontent.com/31975515/137824930-65a09411-bc6b-49f0-8a3a-996dc5a726df.png">
 	</a>
+	<a href="https://github.com/osamhack2021/WEB_Millage_ICM/wiki">
+		<img width="250" alt="docs" src="https://user-images.githubusercontent.com/31975515/137825076-c7b06c2e-6ce8-4c12-97b5-f27e1b633fb2.png">
+	</a>
 	<a href="https://github.com/osamhack2021/WEB_Millage_ICM/issues">
 		<img width="250" alt="issues" src="https://user-images.githubusercontent.com/31975515/137825091-75a70fd4-47f8-4b95-ad22-67699ccb1fa6.png">
 	</a>
