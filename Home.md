@@ -9,3 +9,8 @@
 <p align="center">
 	<img alt="메시지" src="https://user-images.githubusercontent.com/31975515/137829780-364f5262-2e49-4694-a159-5cceef66276c.png">
 </p>
+
+<a href="https://github.com/osamhack2021/WEB_Millage_ICM/wiki/1.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C">1.프로젝트 소개</a> 
+<a href="https://github.com/osamhack2021/WEB_Millage_ICM/wiki/1.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C">1.프로젝트 소개</a> 
+<a href="https://github.com/osamhack2021/WEB_Millage_ICM/wiki/1.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C">1.프로젝트 소개</a> 
+<a href="https://github.com/osamhack2021/WEB_Millage_ICM/wiki/1.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C">1.프로젝트 소개</a> 
