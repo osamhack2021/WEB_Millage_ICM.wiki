@@ -30,4 +30,5 @@
 <a href="https://github.com/osamhack2021/WEB_Millage_ICM/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EC%84%A4%EA%B3%84">12. 디자인 설계</a><br/><br/>
 <a href="https://github.com/osamhack2021/WEB_Millage_ICM/wiki/%EC%B9%B4%EC%B9%B4%EC%98%A4-Olive-License-%EA%B2%80%ED%86%A0-%EA%B2%B0%EA%B3%BC">13. 카카오 올리브 라이센스 검토 결과</a><br/><br/>
 <a href="https://github.com/osamhack2021/WEB_Millage_ICM/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">14. 회의록</a><br/><br/>
+<a href="https://github.com/osamhack2021/WEB_Millage_ICM/blob/main/docs/Slides_for_presentation.pdf">15. 발표자료</a><br/><br/>
 
